@@ -1,0 +1,1 @@
+This repository contains my application materials for the SMILES 2026 Summer School, including my motivation letter and technical solutions. It demonstrates my knowledge and interest in machine learning, deep learning, and artificial intelligence.
